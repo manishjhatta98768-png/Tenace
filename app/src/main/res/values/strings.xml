@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TenAce</string>
+    <string name="app_tagline">Class 10 AI Personal Tutor</string>
+    <string name="nav_hub">Hub</string>
+    <string name="nav_tutor">Tutor</string>
+    <string name="nav_patterns">PYQ Trends</string>
+    <string name="nav_practice">Practice</string>
+    <string name="cd_app_hero">Class 10 study desk illustration</string>
+    <string name="cd_empty_doubts">Class 10 exam analysis illustration</string>
+    <string name="cd_attach_photo">Attach question photo</string>
+    <string name="cd_send_message">Send doubt to tutor</string>
+    <string name="cd_bookmark_doubt">Bookmark explanation</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_board_settings">Board and profile settings</string>
+    <string name="cd_new_chat">Start new doubt session</string>
+</resources>

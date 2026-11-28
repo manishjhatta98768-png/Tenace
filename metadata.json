@@ -1,0 +1,6 @@
+{
+  "name": "TenAce",
+  "description": "Class 10 AI personal tutor with doubt solving, past year paper (PYQ) pattern analysis, and board-style practice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
